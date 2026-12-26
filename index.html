@@ -6,7 +6,7 @@
   <title>Vaibhav Devram — Software Engineering Portfolio</title>
   <meta
     name="description"
-    content="Vaibhav Harishchandra Devram — Third-year Computer Engineering student building full-stack, backend, Android, and C++20 systems."
+    content="Vaibhav Harishchandra Devram — Third-year Computer Engineering student building backend APIs, full-stack platforms, native Android apps, and C++20 systems."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,12 +46,20 @@
         </h1>
         <p class="hero-sub">
           Third-year Computer Engineering student (CGPA 8.14/10) in Pune, India. I ship
-          <strong>full-stack platforms</strong>, <strong>backend APIs</strong>,
-          <strong>native Android apps</strong>, and <strong>C++20 game AI systems</strong>
-          with clean architecture and automated tests.
+          <strong>backend systems &amp; APIs</strong>, <strong>full-stack AI platforms</strong>,
+          <strong>native Android apps</strong>, and <strong>C++20 game AI</strong> — with live
+          demos, downloadable builds, and automated tests.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#projects" class="btn btn-primary">Explore Shipped Work</a>
+          <a
+            href="https://smart-route-tracker-vd.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            Live Demo ↗
+          </a>
           <a
             href="https://github.com/VaibhavDevram"
             target="_blank"
@@ -72,6 +80,7 @@
         <div class="hero-meta">
           <span>📍 Pune, Maharashtra, India</span>
           <span>🎓 B.E. Computer Engg. (2024–2028)</span>
+          <span>⚡ 4 Shipped Projects · Live Builds</span>
           <span>🗣️ English · Hindi · Marathi</span>
         </div>
       </div>
@@ -82,7 +91,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Selected Work</p>
+            <p class="eyebrow">Proof of Work</p>
             <h2>Shipped Engineering Projects</h2>
           </div>
           <div class="filter-group" role="tablist" aria-label="Filter projects">
@@ -96,172 +105,270 @@
         <div class="projects-grid">
           <!-- VitaScan AI -->
           <article class="project-card" data-category="fullstack">
-            <div class="card-top">
-              <span class="project-type">Team Project · Web + Android</span>
-              <div class="card-links">
-                <a
-                  href="https://github.com/VaibhavDevram/VitaScan-AI"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub ↗
-                </a>
-              </div>
+            <div class="project-media">
+              <img
+                src="assets/vitascan.png"
+                alt="VitaScan AI web prototype showing report upload and nearby doctors map"
+                loading="lazy"
+              />
+              <span class="media-badge">Team of 4 · Web + Android</span>
             </div>
-            <h3>VitaScan AI</h3>
-            <p class="project-tagline">AI-Based Pathology Reports Analyzer</p>
-            <ul class="project-points">
-              <li>
-                Built in a 4-member team as a web and Capacitor Android platform converting
-                JPG/PNG/PDF pathology reports into structured insights across
-                <strong>20+ report categories</strong> and <strong>150+ biomarkers</strong>.
-              </li>
-              <li>
-                Engineered a modular pipeline combining OCR parsing, biomarker normalization,
-                and Google Gemini AI (<code>@google/genai</code>) for plain-language notes,
-                risk meters, and report comparisons in Hindi and English.
-              </li>
-              <li>
-                Integrated Firebase Auth, dedicated Doctor &amp; Medical portals, and
-                Leaflet/OpenStreetMap discovery with privacy-first role separation.
-              </li>
-            </ul>
-            <div class="tags">
-              <span>React</span>
-              <span>Vite</span>
-              <span>Firebase</span>
-              <span>Gemini API</span>
-              <span>Leaflet/OSM</span>
-              <span>Capacitor</span>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="project-type">AI Healthcare Platform</span>
+                <div class="card-links">
+                  <a
+                    href="https://github.com/VaibhavDevram/VitaScan-AI"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+              <h3>VitaScan AI</h3>
+              <p class="project-tagline">AI-Based Pathology Reports Analyzer</p>
+              <div class="role-callout">
+                <strong>My Role:</strong> Backend, OCR scanning pipeline, API integration &amp;
+                database (built alongside 1 teammate).
+              </div>
+              <ul class="project-points">
+                <li>
+                  Converts JPG/PNG/PDF pathology reports into structured insights across
+                  <strong>20+ report categories</strong> and <strong>150+ biomarkers</strong>.
+                </li>
+                <li>
+                  Modular OCR + biomarker normalization pipeline paired with Google Gemini AI
+                  (<code>@google/genai</code>) for plain-language Hindi/English notes &amp; risk
+                  meters.
+                </li>
+                <li>
+                  Firebase Auth with dedicated Doctor &amp; Medical portals and
+                  Leaflet/OpenStreetMap discovery with privacy-first role separation.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>React</span>
+                <span>Firebase</span>
+                <span>Gemini API</span>
+                <span>OCR Pipeline</span>
+                <span>Leaflet/OSM</span>
+                <span>Capacitor</span>
+              </div>
             </div>
           </article>
 
           <!-- Smart Route Tracker -->
           <article class="project-card" data-category="fullstack">
-            <div class="card-top">
-              <span class="project-type">Full-Stack · ML Routing</span>
-              <div class="card-links">
-                <a
-                  href="https://github.com/VaibhavDevram/Smart-Route-Tracker"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub ↗
-                </a>
+            <a
+              href="https://smart-route-tracker-vd.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-media media-graphic media-route"
+              aria-label="Open Smart Route Tracker live demo"
+            >
+              <div class="graphic-grid"></div>
+              <div class="graphic-center">
+                <span class="graphic-label">LIVE WEB APP + FASTAPI DOCS</span>
+                <span class="graphic-title">Dijkstra &amp; A* · OSRM Routing</span>
+                <span class="graphic-sub">30-node graph · 5 travel modes · 7/7 pytest passing</span>
               </div>
-            </div>
-            <h3>Smart Route Tracker</h3>
-            <p class="project-tagline">Intelligent Navigation Platform</p>
-            <ul class="project-points">
-              <li>
-                Engineered a Pune/PCMC navigation platform with a modular FastAPI backend,
-                SQLAlchemy/SQLite persistence, Docker setup, and an interactive React + Leaflet
-                map with live GPS and double-click pin selection.
-              </li>
-              <li>
-                Implemented a 30-node road graph in NetworkX with custom
-                <strong>Dijkstra</strong> and <strong>A*</strong> (Haversine heuristic), paired
-                with OSRM street-level routing across 5 travel modes.
-              </li>
-              <li>
-                Trained a scikit-learn <code>RandomForestRegressor</code> traffic model on 2,400
-                simulated samples (non-live data) persisted via Joblib, with fuzzy geocoding and
-                <strong>7/7 passing pytest tests</strong>.
-              </li>
-            </ul>
-            <div class="tags">
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>NetworkX</span>
-              <span>scikit-learn</span>
-              <span>React</span>
-              <span>Docker</span>
+              <span class="media-badge media-badge-live">● Live Demo</span>
+            </a>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="project-type">Full-Stack · ML Routing</span>
+                <div class="card-links">
+                  <a
+                    href="https://smart-route-tracker-vd.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-highlight"
+                  >
+                    Live Demo ↗
+                  </a>
+                  <a
+                    href="https://smart-route-tracker-api.onrender.com/docs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    API Docs ↗
+                  </a>
+                  <a
+                    href="https://github.com/VaibhavDevram/Smart-Route-Tracker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+              <h3>Smart Route Tracker</h3>
+              <p class="project-tagline">Intelligent Navigation Platform (Pune / PCMC)</p>
+              <div class="role-callout">
+                <strong>Engineering Note:</strong> Trained on 2,400 simulated peak-hour/weather
+                samples (honestly labeled non-live training data) for ETA adjustments.
+              </div>
+              <ul class="project-points">
+                <li>
+                  Modular FastAPI backend, SQLAlchemy/SQLite route-history persistence, Docker
+                  setup, and React + Leaflet map with live GPS &amp; double-click pins.
+                </li>
+                <li>
+                  Custom <strong>Dijkstra</strong> and <strong>A*</strong> (Haversine heuristic) in
+                  NetworkX paired with OSRM street-level routing across 5 travel modes.
+                </li>
+                <li>
+                  Persisted scikit-learn <code>RandomForestRegressor</code> model via Joblib, fuzzy
+                  geocoding, and <strong>7/7 passing pytest tests</strong>.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>NetworkX</span>
+                <span>scikit-learn</span>
+                <span>React</span>
+                <span>Docker</span>
+              </div>
             </div>
           </article>
 
           <!-- RidePilot -->
           <article class="project-card" data-category="android">
-            <div class="card-top">
-              <span class="project-type">Android · Node.js Backend</span>
-              <div class="card-links">
-                <a
-                  href="https://github.com/VaibhavDevram/RidePilot"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub ↗
-                </a>
+            <a
+              href="https://github.com/VaibhavDevram/RidePilot/releases/tag/v1.0.0"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-media media-graphic media-android"
+              aria-label="Open RidePilot v1.0.0 release"
+            >
+              <div class="graphic-grid"></div>
+              <div class="graphic-center">
+                <span class="graphic-label">NATIVE ANDROID · MVVM · EXPRESS API</span>
+                <span class="graphic-title">RidePilot v1.0.0</span>
+                <span class="graphic-sub">Jetpack Compose · Notification Listener · PostgreSQL</span>
               </div>
-            </div>
-            <h3>RidePilot</h3>
-            <p class="project-tagline">Automatic Ride Acceptor &amp; Android Driver Assistant</p>
-            <ul class="project-points">
-              <li>
-                Built a native Android app using Kotlin, Jetpack Compose (Material 3), and MVVM
-                with foreground, notification-listener, and accessibility services plus a
-                companion simulator module.
-              </li>
-              <li>
-                Developed ride-offer parsing, configurable filtering, preference storage,
-                localization utilities (<code>LocaleHelper</code>), runtime permissions, and
-                ZXing QR support.
-              </li>
-              <li>
-                Implemented a Node.js, TypeScript, and Express backend with PostgreSQL/PGlite,
-                Zod validation, relational schema docs, and automated API tests via
-                <code>tsx</code>.
-              </li>
-            </ul>
-            <div class="tags">
-              <span>Kotlin</span>
-              <span>Jetpack Compose</span>
-              <span>MVVM</span>
-              <span>TypeScript</span>
-              <span>Express</span>
-              <span>PostgreSQL</span>
+              <span class="media-badge">APK Available</span>
+            </a>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="project-type">Android · Node.js Backend</span>
+                <div class="card-links">
+                  <a
+                    href="https://github.com/VaibhavDevram/RidePilot/releases/download/v1.0.0/RidePilot-v1.0.0.apk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-highlight"
+                  >
+                    Download APK ↗
+                  </a>
+                  <a
+                    href="https://github.com/VaibhavDevram/RidePilot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+              <h3>RidePilot</h3>
+              <p class="project-tagline">Automatic Ride Acceptor &amp; Android Driver Assistant</p>
+              <div class="role-callout">
+                <strong>Engineering Note:</strong> Built a companion simulator module so ride
+                filtering &amp; accessibility flows can be tested safely without live traffic.
+              </div>
+              <ul class="project-points">
+                <li>
+                  Native Kotlin app with Jetpack Compose (Material 3), MVVM, foreground,
+                  notification-listener, and accessibility services.
+                </li>
+                <li>
+                  Ride-offer parsing, configurable filtering, preference storage,
+                  <code>LocaleHelper</code> localization, runtime permissions, and ZXing QR support.
+                </li>
+                <li>
+                  Node.js, TypeScript, and Express backend with PostgreSQL/PGlite, Zod request
+                  validation, relational schema docs, and automated API tests via
+                  <code>tsx</code>.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Kotlin</span>
+                <span>Jetpack Compose</span>
+                <span>MVVM</span>
+                <span>TypeScript</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+              </div>
             </div>
           </article>
 
           <!-- Shadow Protocol -->
           <article class="project-card" data-category="systems">
-            <div class="card-top">
-              <span class="project-type">C++20 · Game AI</span>
-              <div class="card-links">
-                <a
-                  href="https://github.com/VaibhavDevram/Shadow-Protocol"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub ↗
-                </a>
+            <a
+              href="https://github.com/VaibhavDevram/Shadow-Protocol/releases/tag/v1.0.0"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-media media-logo"
+              aria-label="Open Shadow Protocol v1.0.0 release"
+            >
+              <img
+                src="https://github.com/VaibhavDevram/Shadow-Protocol/raw/main/assets/ui/logo.png"
+                alt="Shadow Protocol: Last Signal logo"
+                loading="lazy"
+              />
+              <span class="media-badge">v1.0.0 Windows Build</span>
+            </a>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="project-type">C++20 · Game AI</span>
+                <div class="card-links">
+                  <a
+                    href="https://github.com/VaibhavDevram/Shadow-Protocol/releases/download/v1.0.0/ShadowProtocol-Windows.zip"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-highlight"
+                  >
+                    Download v1.0 ↗
+                  </a>
+                  <a
+                    href="https://github.com/VaibhavDevram/Shadow-Protocol"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
               </div>
-            </div>
-            <h3>Shadow Protocol: Last Signal</h3>
-            <p class="project-tagline">Tactical Survival Shooter (v1.0)</p>
-            <ul class="project-points">
-              <li>
-                Developed a single-player cyberpunk survival shooter in C++20 and SFML 3 with
-                11 AI operatives, 5 weapons, randomized looting, stealth crouching, synthesized
-                audio, and a 5-phase shrinking safe zone.
-              </li>
-              <li>
-                Implemented <strong>8-directional A* pathfinding</strong> (octile heuristic,
-                corner-cut prevention, periodic caching) and an <strong>8-state FSM</strong>
-                with raycasted vision cones and sound-event investigation.
-              </li>
-              <li>
-                Built circle-vs-tile collision, armor-absorbing combat math, inventory,
-                versioned JSON saves, parameterized SQLite3 Top-5 leaderboard, and passing
-                automated <strong>CTest</strong> unit tests.
-              </li>
-            </ul>
-            <div class="tags">
-              <span>C++20</span>
-              <span>SFML 3</span>
-              <span>A* Pathfinding</span>
-              <span>FSM</span>
-              <span>SQLite3</span>
-              <span>CMake</span>
+              <h3>Shadow Protocol: Last Signal</h3>
+              <p class="project-tagline">Tactical Survival Shooter (v1.0)</p>
+              <div class="role-callout">
+                <strong>Engineering Note:</strong> Chose octile heuristic + corner-cut prevention
+                and periodic path caching to keep 11 AI operatives smooth in real time.
+              </div>
+              <ul class="project-points">
+                <li>
+                  Single-player cyberpunk survival shooter in C++20 &amp; SFML 3 with 11 AI
+                  operatives, 5 weapons, randomized looting, stealth, and a 5-phase safe zone.
+                </li>
+                <li>
+                  8-directional <strong>A* pathfinding</strong> and an <strong>8-state FSM</strong>
+                  with raycasted vision cones and sound-event investigation.
+                </li>
+                <li>
+                  Circle-vs-tile collision, armor-absorbing combat math, versioned JSON saves,
+                  parameterized SQLite3 Top-5 leaderboard, and passing <strong>CTest</strong> suite.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>C++20</span>
+                <span>SFML 3</span>
+                <span>A* Pathfinding</span>
+                <span>FSM</span>
+                <span>SQLite3</span>
+                <span>CMake</span>
+              </div>
             </div>
           </article>
         </div>
