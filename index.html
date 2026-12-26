@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaibhav Devram — Software Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Vaibhav Harishchandra Devram — Third-year Computer Engineering student building full-stack, backend, Android, and C++20 systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">VD<span class="accent">.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="badge">
+          <span class="pulse-dot"></span>
+          Open to Software Engineering Internships · Winner, EUREKA! Campus Round 2026
+        </div>
+        <h1>
+          Vaibhav Harishchandra<br />
+          <span class="gradient-text">Devram</span>
+        </h1>
+        <p class="hero-sub">
+          Third-year Computer Engineering student (CGPA 8.14/10) in Pune, India. I ship
+          <strong>full-stack platforms</strong>, <strong>backend APIs</strong>,
+          <strong>native Android apps</strong>, and <strong>C++20 game AI systems</strong>
+          with clean architecture and automated tests.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a
+            href="https://github.com/VaibhavDevram"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            GitHub ↗
+          </a>
+          <a
+            href="https://linkedin.com/in/vaibhavdevram"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span>📍 Pune, Maharashtra, India</span>
+          <span>🎓 B.E. Computer Engg. (2024–2028)</span>
+          <span>🗣️ English · Hindi · Marathi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Shipped Engineering Projects</h2>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" role="tab">All</button>
+            <button class="filter-btn" data-filter="fullstack" role="tab">Full-Stack / AI</button>
+            <button class="filter-btn" data-filter="android" role="tab">Android / Backend</button>
+            <button class="filter-btn" data-filter="systems" role="tab">C++ / Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- VitaScan AI -->
+          <article class="project-card" data-category="fullstack">
+            <div class="card-top">
+              <span class="project-type">Team Project · Web + Android</span>
+              <div class="card-links">
+                <a
+                  href="https://github.com/VaibhavDevram/VitaScan-AI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3>VitaScan AI</h3>
+            <p class="project-tagline">AI-Based Pathology Reports Analyzer</p>
+            <ul class="project-points">
+              <li>
+                Built in a 4-member team as a web and Capacitor Android platform converting
+                JPG/PNG/PDF pathology reports into structured insights across
+                <strong>20+ report categories</strong> and <strong>150+ biomarkers</strong>.
+              </li>
+              <li>
+                Engineered a modular pipeline combining OCR parsing, biomarker normalization,
+                and Google Gemini AI (<code>@google/genai</code>) for plain-language notes,
+                risk meters, and report comparisons in Hindi and English.
+              </li>
+              <li>
+                Integrated Firebase Auth, dedicated Doctor &amp; Medical portals, and
+                Leaflet/OpenStreetMap discovery with privacy-first role separation.
+              </li>
+            </ul>
+            <div class="tags">
+              <span>React</span>
+              <span>Vite</span>
+              <span>Firebase</span>
+              <span>Gemini API</span>
+              <span>Leaflet/OSM</span>
+              <span>Capacitor</span>
+            </div>
+          </article>
+
+          <!-- Smart Route Tracker -->
+          <article class="project-card" data-category="fullstack">
+            <div class="card-top">
+              <span class="project-type">Full-Stack · ML Routing</span>
+              <div class="card-links">
+                <a
+                  href="https://github.com/VaibhavDevram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3>Smart Route Tracker</h3>
+            <p class="project-tagline">Intelligent Navigation Platform</p>
+            <ul class="project-points">
+              <li>
+                Engineered a Pune/PCMC navigation platform with a modular FastAPI backend,
+                SQLAlchemy/SQLite persistence, Docker setup, and an interactive React + Leaflet
+                map with live GPS and double-click pin selection.
+              </li>
+              <li>
+                Implemented a 30-node road graph in NetworkX with custom
+                <strong>Dijkstra</strong> and <strong>A*</strong> (Haversine heuristic), paired
+                with OSRM street-level routing across 5 travel modes.
+              </li>
+              <li>
+                Trained a scikit-learn <code>RandomForestRegressor</code> traffic model on 2,400
+                simulated samples (non-live data) persisted via Joblib, with fuzzy geocoding and
+                <strong>7/7 passing pytest tests</strong>.
+              </li>
+            </ul>
+            <div class="tags">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>NetworkX</span>
+              <span>scikit-learn</span>
+              <span>React</span>
+              <span>Docker</span>
+            </div>
+          </article>
+
+          <!-- RidePilot -->
+          <article class="project-card" data-category="android">
+            <div class="card-top">
+              <span class="project-type">Android · Node.js Backend</span>
+              <div class="card-links">
+                <a
+                  href="https://github.com/VaibhavDevram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3>RidePilot</h3>
+            <p class="project-tagline">Automatic Ride Acceptor &amp; Android Driver Assistant</p>
+            <ul class="project-points">
+              <li>
+                Built a native Android app using Kotlin, Jetpack Compose (Material 3), and MVVM
+                with foreground, notification-listener, and accessibility services plus a
+                companion simulator module.
+              </li>
+              <li>
+                Developed ride-offer parsing, configurable filtering, preference storage,
+                localization utilities (<code>LocaleHelper</code>), runtime permissions, and
+                ZXing QR support.
+              </li>
+              <li>
+                Implemented a Node.js, TypeScript, and Express backend with PostgreSQL/PGlite,
+                Zod validation, relational schema docs, and automated API tests via
+                <code>tsx</code>.
+              </li>
+            </ul>
+            <div class="tags">
+              <span>Kotlin</span>
+              <span>Jetpack Compose</span>
+              <span>MVVM</span>
+              <span>TypeScript</span>
+              <span>Express</span>
+              <span>PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- Shadow Protocol -->
+          <article class="project-card" data-category="systems">
+            <div class="card-top">
+              <span class="project-type">C++20 · Game AI</span>
+              <div class="card-links">
+                <a
+                  href="https://github.com/VaibhavDevram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3>Shadow Protocol: Last Signal</h3>
+            <p class="project-tagline">Tactical Survival Shooter (v1.0)</p>
+            <ul class="project-points">
+              <li>
+                Developed a single-player cyberpunk survival shooter in C++20 and SFML 3 with
+                11 AI operatives, 5 weapons, randomized looting, stealth crouching, synthesized
+                audio, and a 5-phase shrinking safe zone.
+              </li>
+              <li>
+                Implemented <strong>8-directional A* pathfinding</strong> (octile heuristic,
+                corner-cut prevention, periodic caching) and an <strong>8-state FSM</strong>
+                with raycasted vision cones and sound-event investigation.
+              </li>
+              <li>
+                Built circle-vs-tile collision, armor-absorbing combat math, inventory,
+                versioned JSON saves, parameterized SQLite3 Top-5 leaderboard, and passing
+                automated <strong>CTest</strong> unit tests.
+              </li>
+            </ul>
+            <div class="tags">
+              <span>C++20</span>
+              <span>SFML 3</span>
+              <span>A* Pathfinding</span>
+              <span>FSM</span>
+              <span>SQLite3</span>
+              <span>CMake</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2>Technical Stack</h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Languages</h3>
+            <div class="tags">
+              <span>C++20</span>
+              <span>Python</span>
+              <span>Kotlin</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>SQL</span>
+              <span>C</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Frameworks &amp; Tech</h3>
+            <div class="tags">
+              <span>FastAPI</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>React</span>
+              <span>Jetpack Compose</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Databases &amp; Libraries</h3>
+            <div class="tags">
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>Firebase</span>
+              <span>SQLAlchemy</span>
+              <span>scikit-learn</span>
+              <span>NetworkX</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Tools &amp; Fundamentals</h3>
+            <div class="tags">
+              <span>Git &amp; GitHub</span>
+              <span>Docker</span>
+              <span>CMake</span>
+              <span>OOP</span>
+              <span>DSA</span>
+              <span>DBMS</span>
+              <span>Operating Systems</span>
+              <span>Computer Networks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievement -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2>Education &amp; Recognition</h2>
+          </div>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-card">
+            <span class="edu-year">2024 – 2028</span>
+            <h3>Dr. D. Y. Patil College of Engineering &amp; Innovation, Pune</h3>
+            <p class="edu-degree">B.E. Computer Engineering · Third Year</p>
+            <p class="edu-meta">CGPA: <strong>8.14 / 10</strong></p>
+          </div>
+          <div class="edu-card highlight">
+            <span class="edu-year">2026</span>
+            <h3>Winner — EUREKA! Campus Round 2026</h3>
+            <p class="edu-degree">E-Cell IIT Bombay Initiative, Pune</p>
+            <p class="edu-meta">Recognized for startup &amp; engineering execution.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Let’s build something useful.</h2>
+          <p class="contact-sub">
+            Available for Software Engineering, Backend, Python, C++, and Android Engineering
+            internships (remote or relocation).
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:vaibhavdevram7@gmail.com" class="btn btn-primary">
+            vaibhavdevram7@gmail.com
+          </a>
+          <button id="copy-email" class="btn btn-secondary" type="button">
+            Copy Email
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Vaibhav Harishchandra Devram</span>
+      <div class="footer-links">
+        <a href="https://github.com/VaibhavDevram" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/vaibhavdevram" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:vaibhavdevram7@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
