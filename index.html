@@ -103,6 +103,67 @@
         </div>
 
         <div class="projects-grid">
+          <!-- ScamShield -->
+          <article class="project-card" data-category="fullstack">
+            <a
+              href="https://github.com/VaibhavDevram/ScamShield"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-media"
+              aria-label="Open ScamShield GitHub repository"
+            >
+              <img
+                src="assets/scamshield-ui.jpg"
+                alt="ScamShield local-first contract trap and scam checker UI"
+                loading="lazy"
+              />
+              <span class="media-badge media-badge-live">● New · AI/ML</span>
+            </a>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="project-type">Local-First AI · NLP / RAG</span>
+                <div class="card-links">
+                  <a
+                    href="https://github.com/VaibhavDevram/ScamShield"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-highlight"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+              <h3>ScamShield</h3>
+              <p class="project-tagline">Local-First Contract Trap &amp; Red-Flag Checker</p>
+              <div class="role-callout">
+                <strong>ML Results:</strong> 0.826 Macro-F1 (v1→v2 +0.23 F1 on fair clauses via
+                polarity features), 97.6% Recall@3 Hybrid RRF, 100% span grounding, ~17 ms p50.
+              </div>
+              <ul class="project-points">
+                <li>
+                  Audits leases, job offers, freelance contracts &amp; SaaS terms locally with
+                  deterministic PII masking, <code>🔊 Listen</code> voice playback, and missing-protection checks.
+                </li>
+                <li>
+                  Calibrated Word + Char TF-IDF + <code>LegalPolarityFeatures</code> + LinearSVC
+                  paired with single-file <strong>SQLite FTS5 (BM25) + Vector RRF</strong> playbook retrieval.
+                </li>
+                <li>
+                  Includes CUAD loader, <strong>Qwen2.5-1.5B QLoRA</strong> script, CI-gated
+                  evals, 9/9 passing <code>pytest</code> tests, and Docker Compose setup.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>scikit-learn</span>
+                <span>SQLite FTS5</span>
+                <span>RRF</span>
+                <span>Docker</span>
+              </div>
+            </div>
+          </article>
+
           <!-- VitaScan AI -->
           <article class="project-card" data-category="fullstack">
             <div class="project-media">

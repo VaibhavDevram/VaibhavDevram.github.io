@@ -11,6 +11,9 @@ I build **full-stack web platforms**, **backend APIs**, **native Android apps**,
 
 ### 🚀 Featured Projects
 
+- **[ScamShield](https://github.com/VaibhavDevram/ScamShield)** — *Python, FastAPI, scikit-learn, SQLite FTS5 (BM25) + Vector RRF, Docker*  
+  Local-first contract trap & red-flag checker with PII masking, exact quote grounding (100%), `🔊 Listen` voice playback, `v1/v2` diffing, and CI-gated ML evals (**0.826 Macro-F1**, **97.6% Recall@3**, **~17 ms p50**).
+
 - **[VitaScan AI](https://github.com/VaibhavDevram/VitaScan-AI)** — *React, Vite, Firebase, Gemini API, Leaflet/OSM, Capacitor*  
   AI-based pathology reports analyzer converting JPG/PNG/PDF reports into structured insights across 20+ categories and 150+ biomarkers. *My role: Backend, OCR pipeline, API integration & database (with 1 teammate).*
 
