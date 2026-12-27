@@ -103,6 +103,67 @@
         </div>
 
         <div class="projects-grid">
+          <!-- DocVault AI -->
+          <article class="project-card" data-category="fullstack">
+            <a
+              href="https://github.com/VaibhavDevram/on-device-ai-doc-qa"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-media"
+              aria-label="Open DocVault AI GitHub repository"
+            >
+              <img
+                src="assets/docvault-ai.png"
+                alt="DocVault AI offline PDF question-answering assistant terminal demo"
+                loading="lazy"
+              />
+              <span class="media-badge media-badge-live">● New · On-Device AI</span>
+            </a>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="project-type">On-Device AI · Local RAG</span>
+                <div class="card-links">
+                  <a
+                    href="https://github.com/VaibhavDevram/on-device-ai-doc-qa"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-highlight"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+              <h3>DocVault AI</h3>
+              <p class="project-tagline">Offline PDF Question-Answering Assistant (&lt;4B Local LLM)</p>
+              <div class="role-callout">
+                <strong>Benchmark Results:</strong> 68.0% accuracy (+8.0% over TF-IDF baseline),
+                0.0% hallucination rate on unanswerable traps, ~5.9s avg latency on CPU.
+              </div>
+              <ul class="project-points">
+                <li>
+                  Runs 100% offline using <strong>Qwen2.5-0.5B-Instruct (0.49B params)</strong>—zero
+                  cloud uploads, zero API costs, and full privacy for long technical PDFs.
+                </li>
+                <li>
+                  Page-aware chunking with <strong>BM25 &amp; TF-IDF retrieval</strong> that always
+                  shows the exact PDF page numbers and passages behind every answer.
+                </li>
+                <li>
+                  Includes a repeatable <strong>25-question benchmark</strong> (easy, hard &amp;
+                  unanswerable traps) and controlled TF-IDF → BM25 ablation report.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span>
+                <span>PyTorch</span>
+                <span>Transformers</span>
+                <span>BM25</span>
+                <span>TF-IDF</span>
+                <span>RAG</span>
+              </div>
+            </div>
+          </article>
+
           <!-- ScamShield -->
           <article class="project-card" data-category="fullstack">
             <a
